@@ -1,0 +1,20 @@
+Essa parte entra diretamente no Front End.
+
+Aqui trataremos do uso do TypeScript para aplicações Web, usando o framework React
+
+-----------------------------------------------------------------------------------------
+
+- intrinsic Elements (Elementos Intrínsecos):
+São os elementos básicos da Web, aqueles que já fazem parte do HTML e que o React reconhece automaticamente.
+Exemplos: <div>, <span>, <p>, <a>, <section>, entre outros.
+
+- Value-based Elements (Elementos Baseados em Valor)
+Diferente dos intrínsecos, esses elementos não existem no HTML por padrão. 
+Eles são componentes criados pelo desenvolvedor, seja em forma de função ou classe, e podem ser totalmente personalizados.
+
+Exemplo: 
+class algumaCoisa{
+    render()
+} 
+
+<algumaCoisa />

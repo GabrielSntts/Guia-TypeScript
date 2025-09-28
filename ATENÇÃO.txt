@@ -1,0 +1,38 @@
+https://www.typescriptlang.org/
+
+
+Este é um pequeno Guia/Auxílio para quem deseja aprender TypeScript!
+Aqui você verá exemplos práticos e explicações em forma de comentários no arquivo do código!
+
+
+* Como compilar um código TypeScript:
+
+- Tenha o Node.Js baixado em seu computador;
+- Instale o TypeScript usando o seguinte comando: npm install -g typescript
+- Crie um arquivo chamado "tsconfig.json"
+- Segure "Ctrl", aperte "espaço" e clique na opção
+- Quando você terminar seu código, vá para o terminar e digite: tsc exemplo.ts
+- Vai criar um arquivo .js (exemplo.js)
+- Execute ele 
+
+OBS1.: O TypeScript é compilado em JavaScript, por isso a criação do arquivo .js
+OBS2.: O TypeScript é baixado localmente, ou seja, somente baixe o TS na sua pasta
+
+- Comando para instalar o React: npm install --save-dev @types/react @types/react-dom
+
+
+- Extensões:
+
+ESLint
+Prettier – Code Formatter
+TypeScript Hero
+TypeScript Toolbox
+Auto Import
+Error Lens
+Path Intellisense
+Bracket Pair Color DLW ou Rainbow Brackets
+GitLens
+Jest
+Better Comments
+
+OBS3.: Essas são extensões do Vscode que podem te auxiliar em seu ambiente TypeScript, mas não é necessário ter nenhuma delas

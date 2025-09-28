@@ -1,0 +1,8 @@
+Aqui vou te listar alguns desafios para você fazer e te ajudar a treinar alguns conceitos de TypeScript
+OBS.: O mais importante aqui é chegar no resultado final, o código não precisa ficar lindo 
+(Isso se aplica neste caso, em ambientes sérios e profissionais faça o código de maneira limpa que consuma pouca memória)
+Desafios:
+
+1- Sistema de Calculo de médias = Crie uma função que retornará se um aluno foi aprovado se baseando em uma média ponderada 
+2- Função com Array = Crie uma função que recebe um array de números e retorna o maior valor
+3- Jo-ken-po = Crie um jokenpo (brincadeira) onde o sistema escolha aleatóriamente as jogadas e retorne a vitória, derrota ou empate

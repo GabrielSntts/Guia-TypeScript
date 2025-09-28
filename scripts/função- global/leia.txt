@@ -1,0 +1,14 @@
+* Pequeno exemplo de funções globais usando TypeScript
+
+Nesta pasta, fiz uma pequena função para somar dois números uitilizando o conceito de "import" e "export"
+
+Import: Significa que um arquivo precisará importar funções e funcionalidades de outro arquivo .ts ja existente
+export: Significa que o arquivo vai exportar a sua funcionalidade para outro.
+
+Isso faz uma espécie de corrente para os arquivos TypeScript, onde cada um abriga uma funcionalidade e somente importa de um lugar para o outro. 
+Desta maneira, não é necessário refazer o código ou adicionar um script ja existente
+
+
+* Como executar:
+- npx tsc
+- node dist/main.js ou node main.js

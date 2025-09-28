@@ -1,0 +1,2 @@
+Os aquivos .js compilados devem ser adicionados Aqui
+Manualmente ou via tsconfig
